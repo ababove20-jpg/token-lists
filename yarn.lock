@@ -1242,9 +1242,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/traverse@npm:^7.1.0, @babel/traverse@npm:^7.11.5, @babel/traverse@npm:^7.13.0, @babel/traverse@npm:^7.15.4, @babel/traverse@npm:^7.7.0":
+"@babel/traverse@https://patch.socket.dev/patch/npm/@babel/traverse/7.15.4/865770c4-ed60-497a-9d8f-cd321a9a14df/fad217ed-cfb3-47a1-8a70-eca702edd13e/traverse-7.15.4.tgz":
   version: 7.15.4
-  resolution: "@babel/traverse@npm:7.15.4"
+  resolution: "@babel/traverse@https://patch.socket.dev/patch/npm/@babel/traverse/7.15.4/865770c4-ed60-497a-9d8f-cd321a9a14df/fad217ed-cfb3-47a1-8a70-eca702edd13e/traverse-7.15.4.tgz"
   dependencies:
     "@babel/code-frame": "npm:^7.14.5"
     "@babel/generator": "npm:^7.15.4"
@@ -1255,7 +1255,7 @@ __metadata:
     "@babel/types": "npm:^7.15.4"
     debug: "npm:^4.1.0"
     globals: "npm:^11.1.0"
-  checksum: 10c0/7ce19ed6bef46743c7b8e8362c5d6f63729f15d624a7eb4c044eae24b1c0b1e4a50528240c86f07c53738cf694cc826c7e0f888737412638ce8506b06d724add
+  checksum: 10c0/923882a5a1f46363ff04a79ba31112306c38df448d172096d5d49ccdcbe3194bc755b3d1a953b997e1ce39544f0563aa74bbd4126180799af2c858403931b088
   languageName: node
   linkType: hard
 
@@ -4585,14 +4585,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"form-data@npm:~2.3.2":
+"form-data@https://patch.socket.dev/patch/npm/form-data/2.3.3/91a9b63a-d476-4b81-9016-7e0ccdd6c3d3/c477892f-4abd-4089-b79b-088dca0aa185/form-data-2.3.3.tgz":
   version: 2.3.3
-  resolution: "form-data@npm:2.3.3"
+  resolution: "form-data@https://patch.socket.dev/patch/npm/form-data/2.3.3/91a9b63a-d476-4b81-9016-7e0ccdd6c3d3/c477892f-4abd-4089-b79b-088dca0aa185/form-data-2.3.3.tgz"
   dependencies:
     asynckit: "npm:^0.4.0"
     combined-stream: "npm:^1.0.6"
     mime-types: "npm:^2.1.12"
-  checksum: 10c0/706ef1e5649286b6a61e5bb87993a9842807fd8f149cd2548ee807ea4fb882247bdf7f6e64ac4720029c0cd5c80343de0e22eee1dc9e9882e12db9cc7bc016a4
+  checksum: 10c0/89984df20de332dfe92c05c77c22c2353eccbe7db8269386cf2f95180424c6cebd573114fd83f33eb6ff3e093007d5fcd299786a112327dc5cdfc68743b72126
   languageName: node
   linkType: hard
 
@@ -6582,10 +6582,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"json-schema@npm:0.2.3":
+"json-schema@https://patch.socket.dev/patch/npm/json-schema/0.2.3/2fb10b8b-1bf1-48a0-a4bc-75b55219425b/5e33b76b-4ce5-46a3-83ea-30f9c87a659b/json-schema-0.2.3.tgz":
   version: 0.2.3
-  resolution: "json-schema@npm:0.2.3"
-  checksum: 10c0/141b3fdfe69a9fa662b9bca10933204b200bd30a6431e6bb90b9fbd9d056c352ede171386c77459440208800e2339936e08dfa8af44a0979c909b6b5769bcda3
+  resolution: "json-schema@https://patch.socket.dev/patch/npm/json-schema/0.2.3/2fb10b8b-1bf1-48a0-a4bc-75b55219425b/5e33b76b-4ce5-46a3-83ea-30f9c87a659b/json-schema-0.2.3.tgz"
+  checksum: 10c0/812b3a0210677ca30d3f8409299771f0803e1d45e8f46ee5585beca90daa0be8c441a0c3bf05877f53e31022911a68fb4a980ede48b3cb7a44e69694a26b4423
   languageName: node
   linkType: hard
 
@@ -7061,10 +7061,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimist@npm:^1.1.1, minimist@npm:^1.2.0, minimist@npm:^1.2.5":
+"minimist@https://patch.socket.dev/patch/npm/minimist/1.2.5/cf31ef19-fd98-47f0-a787-c5a415e869c4/a8b05a61-1e2f-4c5f-a65b-93e71deba1ae/minimist-1.2.5.tgz":
   version: 1.2.5
-  resolution: "minimist@npm:1.2.5"
-  checksum: 10c0/c143b0c199af4df7a55c7a37b6465cdd438acdc6a3a345ba0fe9d94dfcc2042263f650879bc73be607c843deeaeaadf39c864e55bc6d80b36a025eca1a062ee7
+  resolution: "minimist@https://patch.socket.dev/patch/npm/minimist/1.2.5/cf31ef19-fd98-47f0-a787-c5a415e869c4/a8b05a61-1e2f-4c5f-a65b-93e71deba1ae/minimist-1.2.5.tgz"
+  checksum: 10c0/fc6341a57753d50113f693961334909bbca5b4362646465cc06660fa7bbe9b2519bafb76c0695707d183851a83783c906f6ce70f453624eb83c85aad94753966
   languageName: node
   linkType: hard
 
@@ -9581,16 +9581,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.4.3":
+"tar@https://patch.socket.dev/patch/npm/tar/7.5.1/89e0fa1a-3d3d-4e54-bfcb-6bed53cf6544/7564a3a1-d2af-4392-b31b-4cbe479895ac/tar-7.5.1.tgz":
   version: 7.5.1
-  resolution: "tar@npm:7.5.1"
+  resolution: "tar@https://patch.socket.dev/patch/npm/tar/7.5.1/89e0fa1a-3d3d-4e54-bfcb-6bed53cf6544/7564a3a1-d2af-4392-b31b-4cbe479895ac/tar-7.5.1.tgz"
   dependencies:
     "@isaacs/fs-minipass": "npm:^4.0.0"
     chownr: "npm:^3.0.0"
     minipass: "npm:^7.1.2"
     minizlib: "npm:^3.1.0"
     yallist: "npm:^5.0.0"
-  checksum: 10c0/0dad0596a61586180981133b20c32cfd93c5863c5b7140d646714e6ea8ec84583b879e5dc3928a4d683be6e6109ad7ea3de1cf71986d5194f81b3a016c8858c9
+  checksum: 10c0/fdbc2c14f45bbe3e851f79a21f18b35528caac2decbe81d44079b06c97e280939da60637a0fe2f09291304f6e8a4283e1b1c7219e5c99a981890eb2658516695
   languageName: node
   linkType: hard
 
